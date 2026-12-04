@@ -1658,3 +1658,4 @@ deps_kernel/sched/fair.o := \
 kernel/sched/fair.o: $(deps_kernel/sched/fair.o)
 
 $(deps_kernel/sched/fair.o):
+#SYMVER sched_smt_present 0xe8397e15

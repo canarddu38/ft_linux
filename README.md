@@ -12,3 +12,6 @@ The first project of the Kernel branch! This is a simple LFS which will be used 
 - [ ] GRUB
 - [ ] vmlinuz-<linux_version>-<student_login>
 - [ ] 
+
+## Sources
+- [linuxfromscratch.org](https://linuxfromscratch.org/lfs/view/12.4)

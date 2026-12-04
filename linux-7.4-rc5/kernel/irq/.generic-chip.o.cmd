@@ -1256,3 +1256,20 @@ deps_kernel/irq/generic-chip.o := \
 kernel/irq/generic-chip.o: $(deps_kernel/irq/generic-chip.o)
 
 $(deps_kernel/irq/generic-chip.o):
+#SYMVER irq_gc_noop 0xb3b77d3c
+#SYMVER irq_gc_mask_disable_reg 0x9db9af33
+#SYMVER irq_gc_mask_set_bit 0xaa80ded7
+#SYMVER irq_gc_mask_clr_bit 0x9ac06ca8
+#SYMVER irq_gc_unmask_enable_reg 0x2014312c
+#SYMVER irq_gc_ack_set_bit 0x6b12bad4
+#SYMVER irq_gc_mask_disable_and_ack_set 0x577c2b35
+#SYMVER irq_gc_set_wake 0x289896f7
+#SYMVER irq_alloc_generic_chip 0x5b90df5a
+#SYMVER irq_domain_alloc_generic_chips 0x1c236cea
+#SYMVER irq_domain_remove_generic_chips 0x16418bc3
+#SYMVER __irq_alloc_domain_generic_chips 0x4ae1eb37
+#SYMVER irq_get_domain_generic_chip 0xf2294585
+#SYMVER irq_generic_chip_ops 0xe86b0ad7
+#SYMVER irq_setup_generic_chip 0xee8dda18
+#SYMVER irq_setup_alt_chip 0x7fe994e4
+#SYMVER irq_remove_generic_chip 0x8c595240

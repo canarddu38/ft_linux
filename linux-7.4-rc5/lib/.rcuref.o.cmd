@@ -673,3 +673,5 @@ deps_lib/rcuref.o := \
 lib/rcuref.o: $(deps_lib/rcuref.o)
 
 $(deps_lib/rcuref.o):
+#SYMVER rcuref_get_slowpath 0xd714b6fa
+#SYMVER rcuref_put_slowpath 0x4d129f9d

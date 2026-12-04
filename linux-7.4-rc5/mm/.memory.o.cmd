@@ -1579,3 +1579,22 @@ deps_mm/memory.o := \
 mm/memory.o: $(deps_mm/memory.o)
 
 $(deps_mm/memory.o):
+#SYMVER zap_special_vma_range 0x237bb841
+#SYMVER vm_insert_pages 0xed03fd18
+#SYMVER vm_insert_page 0xd2ea9a40
+#SYMVER vm_map_pages 0xfd1163dd
+#SYMVER vm_map_pages_zero 0x34625dbf
+#SYMVER vmf_insert_pfn_prot 0xeb144b5e
+#SYMVER vmf_insert_pfn 0x8c6fda68
+#SYMVER vmf_insert_page_mkwrite 0xc8241a2e
+#SYMVER vmf_insert_mixed 0xb5e19d0c
+#SYMVER remap_pfn_range 0xf4e9e807
+#SYMVER vm_iomap_memory 0xc5d78f0a
+#SYMVER apply_to_page_range 0x5813df6b
+#SYMVER unmap_mapping_pages 0x24e9a696
+#SYMVER unmap_mapping_range 0x74d1c905
+#SYMVER handle_mm_fault 0x05c7f808
+#SYMVER follow_pfnmap_start 0x4f1981f1
+#SYMVER follow_pfnmap_end 0x3ef6b103
+#SYMVER generic_access_phys 0x5f8454dc
+#SYMVER access_process_vm 0x7c69f1dc
