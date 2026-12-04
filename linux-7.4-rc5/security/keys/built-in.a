@@ -1,0 +1,39 @@
+!<thin>
+//                                              254       `
+gc.o/
+key.o/
+keyring.o/
+keyctl.o/
+permission.o/
+process_keys.o/
+request_key.o/
+request_key_auth.o/
+user_defined.o/
+compat.o/
+compat_dh.o/
+proc.o/
+sysctl.o/
+persistent.o/
+dh.o/
+keyctl_pkey.o/
+encrypted-keys/encrypted.o/
+encrypted-keys/ecryptfs_format.o/
+
+/0              0           0     0     644     354960    `
+/6              0           0     0     644     469304    `
+/13             0           0     0     644     561408    `
+/24             0           0     0     644     541712    `
+/34             0           0     0     644     309336    `
+/48             0           0     0     644     505056    `
+/64             0           0     0     644     269256    `
+/79             0           0     0     644     247360    `
+/99             0           0     0     644     181720    `
+/115            0           0     0     644     33416     `
+/125            0           0     0     644     22776     `
+/138            0           0     0     644     205064    `
+/146            0           0     0     644     31200     `
+/156            0           0     0     644     175496    `
+/170            0           0     0     644     87816     `
+/176            0           0     0     644     73432     `
+/191            0           0     0     644     338256    `
+/219            0           0     0     644     19280     `

@@ -6,8 +6,8 @@ The first project of the Kernel branch! This is a simple LFS which will be used 
 - [ ] Kernel sources at `/usr/src/kernel-$(version)`
 - [ ] 3 Partitions: root /boot and swap
 - [ ] Kernel module loader like udev
-- [ ] Kernel version contain julcleme
-- [ ] Hostname julcleme
+- [x] Kernel version contain julcleme
+- [x] Hostname julcleme
 - [ ] systemd
 - [ ] GRUB
 - [ ] vmlinuz-<linux_version>-<student_login>

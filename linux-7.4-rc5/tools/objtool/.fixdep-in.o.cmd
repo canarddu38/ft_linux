@@ -1,0 +1,1 @@
+cmd_/home/debian/42/ft_linux/linux-7.4-rc5/tools/objtool/fixdep-in.o :=  printf "/home/debian/42/ft_linux/linux-7.4-rc5/tools/objtool/%s " fixdep.o | xargs ld -r -o /home/debian/42/ft_linux/linux-7.4-rc5/tools/objtool/fixdep-in.o

@@ -1,0 +1,36 @@
+!<thin>
+//                                              304       `
+entry.o/
+entry_64.o/
+syscall_64.o/
+common.o/
+vdso/vma.o/
+vdso/extable.o/
+vdso/vdso32-setup.o/
+vdso/vdso64/vdso64-image.o/
+vdso/vdso64/vdsox32-image.o/
+vdso/vdso32/vdso32-image.o/
+vsyscall/vsyscall_64.o/
+vsyscall/vsyscall_emu_64.o/
+thunk.o/
+entry_64_fred.o/
+entry_fred.o/
+entry_64_compat.o/
+syscall_32.o/
+/0              0           0     0     644     6080      `
+/9              0           0     0     644     73992     `
+/21             0           0     0     644     567096    `
+/35             0           0     0     644     347904    `
+/45             0           0     0     644     314440    `
+/57             0           0     0     644     330016    `
+/73             0           0     0     644     23088     `
+/94             0           0     0     644     21544     `
+/122            0           0     0     644     21552     `
+/151            0           0     0     644     25448     `
+/179            0           0     0     644     457608    `
+/203            0           0     0     644     4808      `
+/231            0           0     0     644     3512      `
+/240            0           0     0     644     5080      `
+/257            0           0     0     644     51008     `
+/271            0           0     0     644     8480      `
+/290            0           0     0     644     614944    `

@@ -1,0 +1,14 @@
+!<thin>
+//                                              104       `
+vma.o/
+extable.o/
+vdso32-setup.o/
+vdso64/vdso64-image.o/
+vdso64/vdsox32-image.o/
+vdso32/vdso32-image.o/
+/0              0           0     0     644     314440    `
+/7              0           0     0     644     330016    `
+/18             0           0     0     644     23088     `
+/34             0           0     0     644     21544     `
+/57             0           0     0     644     21552     `
+/81             0           0     0     644     25448     `
